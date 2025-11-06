@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Вход</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        form { max-width: 300px; }
+        input { width: 100%; padding: 8px; margin: 5px 0; }
+        button { width: 100%; padding: 10px; background: #007bff; color: white; border: none; }
+        a { display: block; text-align: center; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Вход</h1>
+    <form action="/login" method="POST">
+        <input type="text" name="login" placeholder="Логин" required><br>
+        <input type="password" name="password" placeholder="Пароль" required><br>
+        <button type="submit">Войти</button>
+        <a href="/register">Регистрация</a>
+    </form>
+    <div style="margin-top: 20px; padding: 10px; background: #f8f9fa;">
+        <p><strong>Тестовые данные:</strong></p>
+        <p>Администратор: login: <code>admin</code>, password: <code>admin</code></p>
+    </div>
+</body>
+</html>
